@@ -1,4 +1,3 @@
-Project Scope
 Your project should implement at least the following functionality:
 •	User registration, login and logout.
 •	View some content (e.g. blog articles, listings, photos, issues, publications).
